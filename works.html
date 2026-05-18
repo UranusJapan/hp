@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>施工実績｜合同会社 乾建設工業</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{font-family:'Zen Kaku Gothic New',sans-serif;}
+.fade{opacity:0;transform:translateY(30px);transition:0.8s;}
+.fade.show{opacity:1;transform:none;}
+</style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ナビ -->
+
+<header class="fixed w-full z-50 bg-white/80 backdrop-blur shadow">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-4 ">
+    <a href="Untitled-1.html">
+  <img
+    src="logo.png"
+    alt="合同会社 乾建設工業"
+    class="h-24 object-contain"
+  >
+</a>
+    <nav class="space-x-6 text-sm">
+      <a href="Untitled-1.html" class="hover:text-blue-500">TOP</a>
+      <a href="about.html" class="hover:text-blue-500">会社概要</a>
+      <a href="services.html" class="hover:text-blue-500">事業内容</a>
+      <a href="works.html" class="hover:text-blue-500">施工実績</a>
+      <a href="kyujin.html" class="hover:text-blue-500">求人情報</a>
+      <a href="contact.html" class="hover:text-blue-500">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- タイトル -->
+
+<section class="max-w-5xl mx-auto py-23 px-4 fade">
+  <div class="max-w-6xl mx-auto px-6 py-16 pt-32 fade">
+    <h2 class="text-3xl md:text-4xl font-bold mb-2 mt-5">施工実績</h2>
+    <p class="text-gray-400">WORKS</p>
+  </div>
+</section>
+
+<!-- 説明 -->
+
+<section>
+  <div class="max-w-6xl mx-auto px-6 py-12 fade">
+    <p class="text-gray-600 leading-relaxed max-w-3xl">
+      マンション・ビル・公共施設など、様々な現場で施工実績があります。<br>
+      高品質な施工で、多くの現場に携わってきました。
+    </p>
+  </div>
+</section>
+
+<!-- 実績カード -->
+
+<section>
+  <div class="max-w-6xl mx-auto px-6 pb-20 fade">
+
+
+<div class="grid md:grid-cols-3 gap-6">
+
+  <!-- 1 -->
+  <div class="bg-white border shadow-sm overflow-hidden hover:shadow-md transition">
+    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h3 class="font-bold mb-2">マンション建設工事</h3>
+      <p class="text-sm text-gray-500">鳥取県 / 2025年</p>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="bg-white border shadow-sm overflow-hidden hover:shadow-md transition">
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h3 class="font-bold mb-2">ビル新築工事</h3>
+      <p class="text-sm text-gray-500">鳥取県 / 2024年</p>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="bg-white border shadow-sm overflow-hidden hover:shadow-md transition">
+    <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h3 class="font-bold mb-2">公共施設工事</h3>
+      <p class="text-sm text-gray-500">鳥取県 / 2023年</p>
+    </div>
+  </div>
+
+</div>
+
+
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section class="bg-blue-500 text-white">
+  <div class="max-w-6xl mx-auto px-6 py-14 text-center fade">
+    <h3 class="text-lg font-bold mb-4">施工のご相談はこちら</h3>
+    <a href="contact.html" class="bg-white text-blue-500 px-6 py-2 font-bold inline-block">
+      お問い合わせ
+    </a>
+  </div>
+</section>
+
+<!-- フッター -->
+
+<footer class="bg-white text-center py-6 text-gray-400 text-sm border-t">
+  © 2026 (同)乾建設工業
+</footer>
+
+<script>
+const fades=document.querySelectorAll('.fade');
+const ob=new IntersectionObserver(e=>{
+ e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')})
+});
+fades.forEach(el=>ob.observe(el));
+</script>
+
+</body>
+</html>

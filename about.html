@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>会社概要｜合同会社 乾建設工業</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+  font-family:'Zen Kaku Gothic New', sans-serif;
+}
+
+/* アニメーション */
+.fade{
+  opacity:0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+.fade.show{
+  opacity:1;
+  transform: translateY(0);
+}
+</style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ナビ -->
+
+<header class="fixed w-full z-50 bg-white/80 backdrop-blur shadow">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-4 ">
+    <a href="Untitled-1.html">
+  <img
+    src="logo.png"
+    alt="合同会社 乾建設工業"
+    class="h-24 object-contain"
+  >
+</a>
+    <nav class="space-x-6 text-sm">
+      <a href="Untitled-1.html" class="hover:text-blue-500">TOP</a>
+      <a href="about.html" class="hover:text-blue-500">会社概要</a>
+      <a href="services.html" class="hover:text-blue-500">事業内容</a>
+      <a href="works.html" class="hover:text-blue-500">施工実績</a>
+      <a href="kyujin.html" class="hover:text-blue-500">求人情報</a>
+      <a href="contact.html" class="hover:text-blue-500">お問い合わせ</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- ヘッダー -->
+
+<section class="pt-32 max-w-5xl mx-auto py-23 px-4 fade">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-black mb-3 mt-5">会社概要</h2>
+    <p class="text-gray-500">COMPANY PROFILE</p>
+  </div>
+</section>
+
+<!-- コンセプト -->
+
+<section class="max-w-5xl mx-auto py-16 px-6 fade">
+
+  <div class="flex items-start gap-10">
+
+    <!-- 左：文章 -->
+    <div class="w-1/2">
+      <h3 class="text-xl font-bold mb-6">ご挨拶</h3>
+
+      <p class="leading-relaxed text-gray-600">
+        合同会社 乾建設工業は、型枠工事を通じて建設現場を支える専門会社です。<br><br>
+
+        主に型枠を組み立てたり、加工やコンクリート打設を行ってます。<br>
+        精度・安全・スピードすべてにおいて高い品質を追求しています。<br><br>
+
+        これからも技術力の向上と信頼の積み重ねにより、<br>
+        社会に貢献できる企業を目指してまいります。
+      </p>
+    </div>
+
+    <!-- 右：画像 -->
+    <div class="w-1/2">
+      <img
+        src="kaisya.png"
+        alt="会社イメージ"
+        class="w-full h-[300px] object-cover rounded shadow"
+      >
+    </div>
+
+  </div>
+
+</section>
+
+<!-- 会社情報 -->
+
+<section class="max-w-5xl mx-auto pb-20 px-6 fade">
+
+  <h3 class="text-xl font-bold mb-6">会社情報</h3>
+
+  <div class="bg-white shadow-md border">
+
+
+<table class="w-full text-sm">
+
+  <tr class="border-b">
+    <th class="bg-gray-100 p-4 w-1/3 text-left">会社名</th>
+    <td class="p-4">合同会社 乾建設工業</td>
+  </tr>
+
+  <tr class="border-b">
+    <th class="bg-gray-100 p-4 text-left">代表者</th>
+    <td class="p-4">乾 扶美</td>
+  </tr>
+
+  <tr class="border-b">
+    <th class="bg-gray-100 p-4 text-left">所在地</th>
+    <td class="p-4">鳥取県米子市福市1849-2</td>
+  </tr>
+
+  <tr class="border-b">
+    <th class="bg-gray-100 p-4 text-left">電話番号</th>
+    <td class="p-4">0859-26-5373</td>
+  </tr>
+
+  <tr class="border-b">
+    <th class="bg-gray-100 p-4 text-left">設立</th>
+    <td class="p-4">2014年</td>
+  </tr>
+
+  <tr class="border-b">
+    <th class="bg-gray-100 p-4 text-left">事業内容</th>
+    <td class="p-4">とび土木工事・建設一式工事</td>
+  </tr>
+
+  <tr>
+    <th class="bg-gray-100 p-4 text-left">対応エリア</th>
+    <td class="p-4">主に中国・四国・近畿地方</td>
+  </tr>
+
+</table>
+
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="bg-blue-500 text-white text-center py-14 fade">
+  <h3 class="text-xl font-bold mb-4">お問い合わせ・ご相談はこちら</h3>
+  <a href="contact.html" class="bg-white text-blue-500 px-8 py-3 font-bold inline-block">
+    お問い合わせ
+  </a>
+</section>
+
+<!-- フッター -->
+
+<footer class="bg-white text-center py-6 text-gray-400 text-sm border-t">
+  © 2026 (同)乾建設工業
+</footer>
+
+<!-- JS -->
+
+<script>
+const fadeElements = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+});
+
+fadeElements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お問い合わせ・求人｜合同会社 乾建設工業</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{font-family:'Zen Kaku Gothic New',sans-serif;}
+.fade{opacity:0;transform:translateY(30px);transition:0.8s;}
+.fade.show{opacity:1;transform:none;}
+</style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ナビ -->
+
+<header class="fixed w-full z-50 bg-white/80 backdrop-blur shadow">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-4 ">
+    <a href="Untitled-1.html">
+  <img
+    src="logo.png"
+    alt="合同会社 乾建設工業"
+    class="h-24 object-contain"
+  >
+</a>
+    <nav class="space-x-6 text-sm">
+      <a href="Untitled-1.html" class="hover:text-blue-500">TOP</a>
+      <a href="about.html" class="hover:text-blue-500">会社概要</a>
+      <a href="services.html" class="hover:text-blue-500">事業内容</a>
+      <a href="works.html" class="hover:text-blue-500">施工実績</a>
+      <a href="kyujin.html" class="hover:text-blue-500">求人情報</a>
+      <a href="contact.html" class="hover:text-blue-500">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- タイトル -->
+
+<section class="max-w-5xl mx-auto py-23 px-4 fade">
+  <div class="max-w-6xl mx-auto px-6 py-16 pt-32 fade">
+    <h2 class="text-3xl md:text-4xl font-bold mb-2 mt-5">お問い合わせ</h2>
+    <p class="text-gray-400">CONTACT</p>
+  </div>
+</section>
+
+<!-- フォーム -->
+
+<section class="max-w-xl mx-auto py-10 px-6 fade">
+
+  <form class="flex flex-col gap-4 bg-white p-6 shadow border">
+
+    <input class="p-3 border" type="text" placeholder="お名前" required>
+
+    <input class="p-3 border" type="email" placeholder="メールアドレス" required>
+
+    <textarea class="p-3 border" rows="5" placeholder="お問い合わせ内容をご記入ください"></textarea>
+
+    <button class="bg-blue-500 text-white p-3 font-bold hover:bg-blue-600">
+      送信
+    </button>
+
+  </form>
+
+</section>
+
+<!-- CTA -->
+
+<section class="bg-blue-500 text-white text-center py-14 fade">
+  <h3 class="text-lg font-bold mb-4">お気軽にご相談ください</h3>
+</section>
+
+<!-- フッター -->
+
+<footer class="bg-white text-center py-6 text-gray-400 text-sm border-t">
+  © 2026 (同)乾建設工業
+</footer>
+
+<script>
+const fades=document.querySelectorAll('.fade');
+const ob=new IntersectionObserver(e=>{
+ e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')})
+});
+fades.forEach(el=>ob.observe(el));
+</script>
+
+</body>
+</html>
